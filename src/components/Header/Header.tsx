@@ -20,7 +20,7 @@ export const Header = ({ setIsOpenModal, isOpenModal }: HeaderProps) => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 height: 59,
-                maxWidth: 1440,
+                maxWidth: '100%',
                 margin: '0 auto',
                 paddingLeft: 20,
                 paddingRight: 20,
